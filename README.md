@@ -48,3 +48,6 @@ Email: vibhu7551@gmail.com
 
 ## 🏁 Final Outcome
 A clean, interview-ready QA automation framework showing manual + automation testing skills.
+
+## 📸 Screenshot
+![Project Run Guide](screenshot.png)
