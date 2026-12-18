@@ -1,53 +1,50 @@
-# Selenium + PyTest QA Automation Framework
-**By Vibhu N — Software Test Engineer (Manual, API & Automation Testing)**
+# 🧪 Selenium + PyTest QA Automation Framework
 
-Automated UI tests for the public demo e-commerce site [SauceDemo](https://www.saucedemo.com/) using Python, Selenium WebDriver and PyTest with Page Object Model (POM).
+Welcome to my QA Automation project built with **Python**, **Selenium WebDriver** and **PyTest** using **Page Object Model (POM)**. It tests SauceDemo, a demo e-commerce website.
 
-## Features
-- Page Object Model: `pages/` (Login, Inventory, Cart, Checkout, BasePage)
-- Explicit waits (WebDriverWait + expected conditions), no hard sleep
-- Parametrized negative login tests
-- Screenshot on test failure (`screenshots/`)
-- HTML report (`reports/report.html`)
-- Headless mode option, markers (smoke / regression / login / cart)
-- Manual test cases in `docs/Manual_Test_Cases.md`
+## 🚀 Features
+- ✅ Login testing (valid, invalid, locked user)
+- 🛒 Add to cart / remove from cart testing
+- 💳 Checkout testing
+- 📸 Screenshot on test failure
+- 📊 HTML test report
+- 🏷️ Smoke / Regression markers
 
-## Tech Stack
-Python 3.10+, Selenium 4, PyTest, pytest-html, webdriver-manager, Chrome
+## 🧠 Tech Stack
+| Category | Tools Used |
+|---|---|
+| Language | Python |
+| Automation | Selenium WebDriver |
+| Testing | PyTest, pytest-html |
+| Pattern | Page Object Model |
 
-## Setup
+## 🏗️ Project Setup
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Vibhu7551/selenium-pytest-qa-framework.git
 cd selenium-pytest-qa-framework
-python -m venv venv
-# Windows: venv\Scripts\activate   |   Mac/Linux: source venv/bin/activate
 pip install -r requirements.txt
+pytest
+```
+Open `reports/report.html` after run.
+
+## 🧩 Folder Structure
+```
+pages/       Login, Inventory, Cart, Checkout pages
+tests/       test_login.py, test_cart_checkout.py
+docs/        Manual test cases, Interview guide
+test-data/   users.csv
+utils/       helper functions
 ```
 
-## Run Tests
-```bash
-pytest                              # all tests + HTML report
-pytest --headless                   # headless Chrome
-pytest -m smoke                     # smoke only
-pytest tests/test_login.py -v       # login module only
-pytest -k checkout                  # checkout tests
-```
-Open `reports/report.html` in browser after run.
+## 🧪 Tests Implemented
+- ✅ 10 automated tests
+- ✅ 12 manual test cases
+- ✅ Explicit waits, parametrized tests
 
-## Project Structure
-```
-config.py          base URL, demo credentials
-conftest.py        driver fixture, headless, screenshot on failure
-pages/             Page Object classes
-tests/             test_login.py, test_cart_checkout.py
-docs/              manual test cases, interview guide
-test-data/         users.csv
-reports/ screenshots/
-```
-
-## Test Coverage (10 tests)
-Valid login, 5 invalid/locked/empty login cases, add-to-cart badge, remove from cart, checkout complete, checkout missing-info validation.
-
-## Author
-Vibhu N | Thoothukudi, Tamil Nadu | vibhu7551@gmail.com
+## 🧑‍💻 Author
+**Vibhu N** — Software Test Engineer (Manual, API & Automation)
 GitHub: github.com/Vibhu7551 | LinkedIn: linkedin.com/in/vibhu-n-b91b16217
+Email: vibhu7551@gmail.com
+
+## 🏁 Final Outcome
+A clean, interview-ready QA automation framework showing manual + automation testing skills.
